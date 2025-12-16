@@ -1,0 +1,27 @@
+# daily_5_practice.py
+
+# 1. Hello & Input
+name = "GitUser"
+print("Hello", name)
+
+# 2. Even or Odd
+num = 10
+print("Even" if num % 2 == 0 else "Odd")
+
+# 3. Factorial
+n = 5
+fact = 1
+for i in range(1, n + 1):
+    fact *= i
+print("Factorial:", fact)
+
+# 4. List Operations
+nums = [1, 2, 3, 4, 5]
+print("Max:", max(nums))
+print("Sum:", sum(nums))
+
+# 5. Function
+def square(x):
+    return x * x
+
+print("Square:", square(4))
